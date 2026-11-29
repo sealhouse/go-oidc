@@ -8,6 +8,6 @@ permissions: {}
 
 jobs:
   merge:
-    uses: sealhouse/ci/.github/workflows/merge.yaml@e9a060c93a69a23072382616dd5f1431981cd4e0
+    uses: sealhouse/ci/.github/workflows/merge.yaml@f441a3ebcde92885de60158e406d8c68c1553f5d
     with:
-      ci-ref: e9a060c93a69a23072382616dd5f1431981cd4e0
+      ci-ref: f441a3ebcde92885de60158e406d8c68c1553f5d
